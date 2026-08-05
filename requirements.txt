@@ -1,0 +1,17 @@
+pyspark
+
+delta-spark
+
+apache-airflow
+
+apache-airflow-providers-databricks
+
+pandas
+
+numpy
+
+matplotlib
+
+jupyter
+
+requests
